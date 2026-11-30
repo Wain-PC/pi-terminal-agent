@@ -1,0 +1,13 @@
+<idea-plugin>
+    <id>dev.piterminal.provider</id>
+    <name>Pi Terminal Agent</name>
+    <version>0.1.0</version>
+    <!-- shortcut: Internal Terminal API; reverify the provider when targeting another IDE build line. -->
+    <idea-version since-build="262" until-build="262.*" />
+    <description>Adds the installed Pi coding agent to the Terminal AI Agents dropdown.</description>
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.plugins.terminal</depends>
+    <extensions defaultExtensionNs="org.jetbrains.plugins.terminal">
+        <terminalAgentProvider implementation="dev.piterminal.PiTerminalAgentProvider" />
+    </extensions>
+</idea-plugin>
