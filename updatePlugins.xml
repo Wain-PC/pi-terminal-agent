@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+    <plugin id="dev.piterminal.provider"
+            url="https://github.com/Wain-PC/pi-terminal-agent/releases/download/v0.1.0/pi-terminal-agent.zip"
+            version="0.1.0">
+        <idea-version since-build="262" until-build="262.*" />
+        <name>Pi Terminal Agent</name>
+        <description>Adds the installed Pi coding agent to the Terminal AI Agents dropdown.</description>
+    </plugin>
+</plugins>
